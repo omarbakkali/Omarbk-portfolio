@@ -1,4 +1,4 @@
-PORTFOLIO OMAR EL BAKKALI — V12
+PORTFOLIO OMAR EL BAKKALI — V25
 
 Nouveautés :
 - Le bouton "Voir les détails" fonctionne maintenant : le script se chargeait avant la fenêtre dans la page, donc le clic ne faisait rien. Corrigé (script.js est chargé à la fin de index.html).
@@ -73,3 +73,19 @@ V20 : liens GitHub ajoutés : bouton "GitHub" sur chaque carte projet de l'accue
 V21 : CV mis à jour (projet "Gestion des réservations" retiré).
 
 V22 : ajout du projet DAR ANFA PALACE (site d'hôtel, Vercel + GitHub) : carte 05/05 sur l'accueil, page project-daranfa.html, 8 vraies captures dans assets/projects/daranfa/.
+
+V23 :
+- Nouvelle section "Parcours" (formation, expérience, langues) en FR / EN / AR ; numérotation des sections mise à jour (01 → 07).
+- Pied de page complet (présentation, navigation, contact, CV).
+- Image de partage assets/og-image.jpg + balises og:image / twitter:image. IMPORTANT : une fois le site hébergé, remplacer "assets/og-image.jpg" par l'URL complète (https://votre-domaine/assets/og-image.jpg) dans index.html pour que LinkedIn / WhatsApp affichent l'aperçu.
+- Page 404.html (FR / EN / AR), robots.txt, vercel.json (en-têtes de sécurité et cache).
+- Lien "Aller au contenu" (accessibilité clavier).
+- CV en anglais (assets/CV_Omar_El_Bakkali_EN.pdf) : le bouton "Télécharger mon CV" choisit automatiquement le CV selon la langue du site (EN -> anglais, FR / AR -> français).
+- CV français mis à jour avec DAR ANFA PALACE.
+
+V24 : section "Parcours" supprimée (section, styles, traductions et lien du pied de page) ; numérotation des sections revenue à 01 → 06. Tout le reste de V23 est inchangé (pied de page complet, CV FR/EN, page 404, image de partage, etc.).
+
+
+V25 : ajout du projet ZONE DE JEUX (boutique gaming, Vercel + GitHub) : carte 06/06 sur l'accueil, page project-zonedejeux.html,
+8 vraies captures dans assets/projects/zonedejeux/ + aperçu assets/project-previews/zonedejeux-preview.jpg.
+Compteurs 05 -> 06, textes FR / EN / AR mis à jour (intro, note des visuels, meta description).

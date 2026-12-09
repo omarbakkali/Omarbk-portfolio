@@ -719,7 +719,176 @@ window.PROJECTS=[
        ]
      }
    }
- }
+ },
+ {
+    "slug": "zonedejeux",
+    "repo": "https://github.com/omarbakkali/zone-des-jeux",
+    "url": "https://zone-de-jeux.vercel.app/",
+    "platform": "web",
+    "live": true,
+    "images": [
+      "assets/projects/zonedejeux/1.jpg",
+      "assets/projects/zonedejeux/2.jpg",
+      "assets/projects/zonedejeux/3.jpg",
+      "assets/projects/zonedejeux/4.jpg",
+      "assets/projects/zonedejeux/5.jpg",
+      "assets/projects/zonedejeux/6.jpg",
+      "assets/projects/zonedejeux/7.jpg",
+      "assets/projects/zonedejeux/8.jpg"
+    ],
+    "cover": 0,
+    "steps": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "text": {
+      "fr": {
+        "name": "ZONE DE JEUX",
+        "kind": "Boutique gaming en ligne",
+        "title": "Zone de Jeux — Boutique gaming",
+        "description": "Boutique de jeux vidéo en ligne (projet de démonstration) : catalogue, recherche et filtres, panier, favoris et commande enregistrée côté serveur, en trois langues. Aucun paiement en ligne n’est traité.",
+        "how": [
+          {
+            "t": "Page d’accueil",
+            "d": "Un hero immersif présente les jeux en carrousel, avec les chiffres clés et l’accès direct au catalogue et aux offres."
+          },
+          {
+            "t": "Catalogue, recherche et filtres",
+            "d": "Le visiteur filtre les 13 jeux par genre, cherche par titre et trie par prix, nom ou promotion."
+          },
+          {
+            "t": "Fiche d’un jeu",
+            "d": "Visuel, description, plateformes, date de sortie et mode de jeu, avec ajout direct au panier ou aux favoris."
+          },
+          {
+            "t": "Panier & code promo",
+            "d": "Le panier s’ouvre en tiroir latéral : quantités, plateforme choisie, code promo et total recalculé, conservés dans le navigateur."
+          },
+          {
+            "t": "Commande",
+            "d": "Le client renseigne ses coordonnées et son mode de paiement souhaité, puis la commande est envoyée à une API serverless qui recalcule les prix et l’enregistre dans Redis."
+          },
+          {
+            "t": "Trois langues",
+            "d": "L’interface passe en FR, EN ou AR, avec mise en page de droite à gauche pour l’arabe."
+          }
+        ],
+        "features": [
+          "Catalogue de 13 jeux avec recherche, filtres par genre et tri",
+          "Panier, favoris et code promo conservés dans le navigateur",
+          "Commande enregistrée par une API serverless, prix recalculés côté serveur",
+          "Page d’administration protégée et site multilingue (FR / EN / AR) avec RTL"
+        ],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "GSAP",
+          "Node.js",
+          "Redis",
+          "Vercel"
+        ]
+      },
+      "en": {
+        "name": "ZONE DE JEUX",
+        "kind": "Online gaming store",
+        "title": "Zone de Jeux — Gaming store",
+        "description": "Online video game store (demo project): catalogue, search and filters, cart, wishlist and a server-side recorded order, in three languages. No online payment is processed.",
+        "how": [
+          {
+            "t": "Home page",
+            "d": "An immersive hero showcases the games in a carousel, with key figures and direct access to the catalogue and deals."
+          },
+          {
+            "t": "Catalogue, search and filters",
+            "d": "Visitors filter the 13 games by genre, search by title and sort by price, name or discount."
+          },
+          {
+            "t": "Game page",
+            "d": "Artwork, description, platforms, release date and play mode, with direct add to cart or wishlist."
+          },
+          {
+            "t": "Cart & promo code",
+            "d": "The cart opens as a side drawer: quantities, chosen platform, promo code and recalculated total, kept in the browser."
+          },
+          {
+            "t": "Order",
+            "d": "The customer enters their details and preferred payment method, then the order is sent to a serverless API that recalculates prices and stores it in Redis."
+          },
+          {
+            "t": "Three languages",
+            "d": "The interface switches between FR, EN and AR, with a right-to-left layout for Arabic."
+          }
+        ],
+        "features": [
+          "13-game catalogue with search, genre filters and sorting",
+          "Cart, wishlist and promo code kept in the browser",
+          "Order recorded by a serverless API, prices recalculated server-side",
+          "Protected admin page and multilingual site (FR / EN / AR) with RTL"
+        ],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "GSAP",
+          "Node.js",
+          "Redis",
+          "Vercel"
+        ]
+      },
+      "ar": {
+        "name": "ZONE DE JEUX",
+        "kind": "متجر ألعاب فيديو إلكتروني",
+        "title": "Zone de Jeux — متجر ألعاب",
+        "description": "متجر إلكتروني لألعاب الفيديو (مشروع تجريبي): كتالوج وبحث وفلاتر وسلة ومفضلة وطلب يُسجَّل على الخادم، بثلاث لغات. لا تتم معالجة أي دفع عبر الإنترنت.",
+        "how": [
+          {
+            "t": "الصفحة الرئيسية",
+            "d": "واجهة غامرة تعرض الألعاب في شريط متحرك، مع أرقام أساسية ووصول مباشر إلى الكتالوج والعروض."
+          },
+          {
+            "t": "الكتالوج والبحث والفلاتر",
+            "d": "يصفّي الزائر الألعاب الثلاث عشرة حسب النوع، ويبحث بالعنوان، ويرتّب حسب السعر أو الاسم أو التخفيض."
+          },
+          {
+            "t": "صفحة اللعبة",
+            "d": "صورة ووصف ومنصات وتاريخ الإصدار ونمط اللعب، مع إضافة مباشرة إلى السلة أو المفضلة."
+          },
+          {
+            "t": "السلة والرمز الترويجي",
+            "d": "تفتح السلة في لوحة جانبية: الكميات والمنصة المختارة والرمز الترويجي والمجموع المحسوب، محفوظة في المتصفح."
+          },
+          {
+            "t": "الطلب",
+            "d": "يدخل الزبون بياناته وطريقة الدفع المفضلة، ثم يُرسل الطلب إلى API بدون خادم يعيد حساب الأسعار ويحفظه في Redis."
+          },
+          {
+            "t": "ثلاث لغات",
+            "d": "تتبدل الواجهة بين الفرنسية والإنجليزية والعربية، مع تخطيط من اليمين إلى اليسار للعربية."
+          }
+        ],
+        "features": [
+          "كتالوج من 13 لعبة مع بحث وفلاتر حسب النوع وترتيب",
+          "سلة ومفضلة ورمز ترويجي محفوظة في المتصفح",
+          "طلب يُسجَّل عبر API بدون خادم مع إعادة حساب الأسعار على الخادم",
+          "صفحة إدارة محمية وموقع متعدد اللغات (FR / EN / AR) مع دعم RTL"
+        ],
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "GSAP",
+          "Node.js",
+          "Redis",
+          "Vercel"
+        ]
+      }
+    }
+  }
 ];
 window.PROJECT_UI={
  "fr": {
