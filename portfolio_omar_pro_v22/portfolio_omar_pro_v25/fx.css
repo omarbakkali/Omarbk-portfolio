@@ -1,0 +1,28 @@
+/* V18 — animations & défilement (sans effets souris) */
+@keyframes fx-fade{from{opacity:0}to{opacity:1}}
+@keyframes fx-pop{from{opacity:0;transform:scale(.8) translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fx-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fx-up{to{transform:none}}
+body{animation:fx-fade .6s ease backwards}
+body.leaving{opacity:0;transition:opacity .26s ease}
+section[id]{scroll-margin-top:84px}
+.hero .eyebrow,.hero-description,.hero-actions,.socials,.hero-art{animation:fx-fade 1s ease .9s backwards}
+/* intro */
+html.intro-on:before{content:"";position:fixed;inset:0;background:#0b0c10;z-index:99998}
+.intro{position:fixed;inset:0;z-index:99999;background:#0b0c10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:transform .9s cubic-bezier(.76,0,.24,1)}
+.intro.out{transform:translateY(-100%)}
+.intro-mark{font:800 64px Manrope,Arial,sans-serif;letter-spacing:-.05em;color:#f4f2ec;animation:fx-pop .8s cubic-bezier(.2,.7,.1,1) both}.intro-mark span{color:#d6ff68}
+.intro-bar{width:160px;height:2px;background:#ffffff1f;overflow:hidden}.intro-bar i{display:block;height:100%;background:#d6ff68;transform-origin:left;animation:fx-bar 1.2s cubic-bezier(.65,0,.35,1) .2s both}
+html.hold .hero *{animation-play-state:paused}
+/* hero : réseau de points + titre mot par mot */
+.hero{position:relative;isolation:isolate}
+.net{position:absolute;top:0;left:50%;width:100vw;height:100%;transform:translateX(-50%);z-index:-1;pointer-events:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .14em;margin:0 -.04em -.14em}
+.wi{display:inline-block;transform:translateY(112%);animation:fx-up .95s cubic-bezier(.2,.7,.1,1) forwards;animation-delay:calc(.15s + var(--i,0)*.1s)}
+/* retour en haut */
+.to-top{position:fixed;right:24px;bottom:24px;width:46px;height:46px;border:0;border-radius:50%;background:#0b0c10;color:#f4f2ec;font-size:16px;cursor:pointer;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .3s,transform .3s;z-index:90}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.to-top circle{fill:none;stroke:#ffffff22;stroke-width:2}
+.to-top .ring{stroke:#d6ff68;stroke-linecap:round;stroke-dasharray:125.7px;stroke-dashoffset:calc(125.7px - 125.7px*var(--p,0))}
+@media(prefers-reduced-motion:reduce){body,.hero .eyebrow,.hero-description,.hero-actions,.socials,.hero-art{animation:none!important}.wi{transform:none;animation:none}.net,.intro{display:none}}
