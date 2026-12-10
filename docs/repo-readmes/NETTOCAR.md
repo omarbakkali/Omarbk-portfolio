@@ -35,13 +35,13 @@ lavage auto : agences, clients, employés, services, produits, fournisseurs, sor
 
 | Vue d'ensemble | Gestion des agences |
 |---|---|
-| ![Vue d'ensemble](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/project-previews/nettocar/1.jpg) | ![Gestion des agences](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/project-previews/nettocar/2.jpg) |
+| ![Vue d'ensemble](docs/previews/maquette-tableau-de-bord.jpg) | ![Gestion des agences](docs/previews/maquette-agences.jpg) |
 
 | Stock & statistiques |
 |---|
-| ![Stock et statistiques](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/project-previews/nettocar/5.jpg) |
+| ![Stock et statistiques](docs/previews/maquette-stock-statistiques.jpg) |
 
-> ℹ️ **Aperçus illustratifs** : ces visuels sont des maquettes construites à partir des modules réels de
+> ℹ️ **Aperçus illustratifs** (`docs/previews/`) : ces visuels sont des maquettes construites à partir des modules réels de
 > l'application, avec des données d'exemple — ce ne sont pas des captures de l'exécutable. Les captures réelles
 > seront ajoutées prochainement (l'application nécessite Windows + Visual Studio).
 

@@ -262,9 +262,11 @@ d'écran, fonctionnalités, pile technique, installation, sécurité et licence 
 | Dar Anfa Palace | [`Dar-Anfa-Palace.md`](docs/repo-readmes/Dar-Anfa-Palace.md) | [Dar-Anfa-Palace](https://github.com/omarbakkali/Dar-Anfa-Palace) |
 | Zone de Jeux | [`zone-des-jeux.md`](docs/repo-readmes/zone-des-jeux.md) | [zone-des-jeux](https://github.com/omarbakkali/zone-des-jeux) |
 
-Deux fichiers supplémentaires complètent le dossier : un README pour le dépôt
-[daruma-construction](https://github.com/omarbakkali/daruma-construction) et un **README de profil GitHub** prêt à
-coller dans le dépôt `omarbakkali` (voir [`docs/repo-readmes/README.md`](docs/repo-readmes/README.md)).
+Trois fichiers complètent le dossier : un README pour le dépôt
+[daruma-construction](https://github.com/omarbakkali/daruma-construction), un README d'archive pour
+[jeux-catalogue](https://github.com/omarbakkali/jeux-catalogue) et un **README de profil GitHub** prêt à coller dans
+le dépôt `omarbakkali`. Le script [`publish.sh`](docs/repo-readmes/publish.sh) publie le tout en une commande
+(`bash docs/repo-readmes/publish.sh`) — voir [`docs/repo-readmes/README.md`](docs/repo-readmes/README.md).
 
 ---
 

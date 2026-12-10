@@ -42,21 +42,21 @@ code promo, commande enregistrée côté serveur et espace d'administration prot
 
 | Accueil | À la une cette saison |
 |---|---|
-| ![Accueil](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/1.jpg) | ![À la une](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/2.jpg) |
+| ![Accueil](docs/screenshots/01-accueil.jpg) | ![À la une](docs/screenshots/02-a-la-une.jpg) |
 
 | Offres du moment | Catalogue & filtres |
 |---|---|
-| ![Offres](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/3.jpg) | ![Catalogue](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/4.jpg) |
+| ![Offres](docs/screenshots/03-offres.jpg) | ![Catalogue](docs/screenshots/04-catalogue.jpg) |
 
 | Fiche d'un jeu | Panier en tiroir |
 |---|---|
-| ![Fiche jeu](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/5.jpg) | ![Panier](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/6.jpg) |
+| ![Fiche jeu](docs/screenshots/05-fiche-jeu.jpg) | ![Panier](docs/screenshots/06-panier.jpg) |
 
 | Finaliser la commande | Version arabe (RTL) |
 |---|---|
-| ![Commande](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/7.jpg) | ![Interface arabe](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/zonedejeux/8.jpg) |
+| ![Commande](docs/screenshots/07-commande.jpg) | ![Interface arabe](docs/screenshots/08-version-arabe.jpg) |
 
-<sub>Captures réelles du site déployé, avec des données de démonstration.</sub>
+<sub>Captures réelles du site déployé, avec des données de démonstration (`docs/screenshots/`).</sub>
 
 ---
 

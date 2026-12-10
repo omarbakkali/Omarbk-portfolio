@@ -39,21 +39,21 @@ restaurant, expériences, galerie, parcours de réservation et réservation dire
 
 | Accueil | Chambres & suites |
 |---|---|
-| ![Accueil](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/1.jpg) | ![Chambres et suites](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/2.jpg) |
+| ![Accueil](docs/screenshots/01-accueil.jpg) | ![Chambres et suites](docs/screenshots/02-chambres-et-suites.jpg) |
 
 | Suite Junior | Détails du séjour |
 |---|---|
-| ![Suite Junior](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/3.jpg) | ![Détails du séjour](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/4.jpg) |
+| ![Suite Junior](docs/screenshots/03-suite-junior.jpg) | ![Détails du séjour](docs/screenshots/04-details-du-sejour.jpg) |
 
 | Restaurant Le Cèdre | Spa & hammam |
 |---|---|
-| ![Restaurant](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/5.jpg) | ![Spa Anfa](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/6.jpg) |
+| ![Restaurant](docs/screenshots/05-restaurant.jpg) | ![Spa Anfa](docs/screenshots/06-spa-hammam.jpg) |
 
 | Galerie | Version arabe (RTL) |
 |---|---|
-| ![Galerie](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/7.jpg) | ![Interface arabe](https://raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/portfolio_omar_pro_v22/assets/projects/daranfa/8.jpg) |
+| ![Galerie](docs/screenshots/07-galerie.jpg) | ![Interface arabe](docs/screenshots/08-version-arabe.jpg) |
 
-<sub>Captures réelles du site déployé, avec des contenus de démonstration.</sub>
+<sub>Captures réelles du site déployé, avec des contenus de démonstration (`docs/screenshots/`).</sub>
 
 ---
 

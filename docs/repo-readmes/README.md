@@ -1,44 +1,71 @@
 # README professionnels — dépôts projets
 
-Ce dossier contient un **README prêt à publier** pour chacun des six dépôts projets. Chaque fichier suit la même
-structure : en-tête et badges, résumé en anglais, sommaire, captures d'écran, contexte et besoin, fonctionnalités,
-pile technique, arborescence, installation, configuration, sécurité, déploiement, feuille de route, auteur et licence.
+Ce dossier contient un **README prêt à publier** pour chaque dépôt, avec ses captures d'écran, plus un script qui
+publie tout d'un coup. Chaque fichier suit la même trame : en-tête et badges, résumé en anglais, sommaire, galerie de
+captures, contexte et besoin, fonctionnalités, pile technique, arborescence, installation pas à pas, configuration,
+sécurité, déploiement, feuille de route, auteur et licence.
 
-| Fichier | Dépôt cible | Captures utilisées | Remarque |
+## Contenu
+
+| Fichier | Dépôt cible | Captures | État |
 |---|---|---|---|
-| [`MOREA-Concierge.md`](MOREA-Concierge.md) | [MOREA-Concierge](https://github.com/omarbakkali/MOREA-Concierge) | hébergées dans ce portfolio | dépôt à vérifier : s'il est privé, remplacez le lien |
-| [`SyndicPro.md`](SyndicPro.md) | [SyndicPro](https://github.com/omarbakkali/SyndicPro) | `syndicpro/docs/screenshots/` (déjà dans le dépôt) | — |
-| [`TECHSOL.md`](TECHSOL.md) | [TECHSOL](https://github.com/omarbakkali/TECHSOL) | `techsol-reservation/docs/screenshots/` (déjà dans le dépôt) | — |
-| [`NETTOCAR.md`](NETTOCAR.md) | [NETTOCAR](https://github.com/omarbakkali/NETTOCAR) | aperçus illustratifs | à remplacer par de vraies captures Windows |
-| [`Dar-Anfa-Palace.md`](Dar-Anfa-Palace.md) | [Dar-Anfa-Palace](https://github.com/omarbakkali/Dar-Anfa-Palace) | hébergées dans ce portfolio | — |
-| [`zone-des-jeux.md`](zone-des-jeux.md) | [zone-des-jeux](https://github.com/omarbakkali/zone-des-jeux) | hébergées dans ce portfolio | — |
-| [`daruma-construction.md`](daruma-construction.md) | [daruma-construction](https://github.com/omarbakkali/daruma-construction) | aucune | pages `pages/*` encore à créer |
+| [`MOREA-Concierge.md`](MOREA-Concierge.md) | [MOREA-Concierge](https://github.com/omarbakkali/MOREA-Concierge) | distantes (portfolio) | à publier à la main — dépôt non accessible depuis l'agent |
+| [`SyndicPro.md`](SyndicPro.md) | [SyndicPro](https://github.com/omarbakkali/SyndicPro) | `syndicpro/docs/screenshots/` (déjà dans le dépôt) | prêt |
+| [`TECHSOL.md`](TECHSOL.md) | [TECHSOL](https://github.com/omarbakkali/TECHSOL) | `techsol-reservation/docs/screenshots/` (déjà dans le dépôt) | prêt |
+| [`Dar-Anfa-Palace.md`](Dar-Anfa-Palace.md) | [Dar-Anfa-Palace](https://github.com/omarbakkali/Dar-Anfa-Palace) | `docs/screenshots/` (8 captures) | prêt |
+| [`zone-des-jeux.md`](zone-des-jeux.md) | [zone-des-jeux](https://github.com/omarbakkali/zone-des-jeux) | `docs/screenshots/` (8 captures) | prêt |
+| [`NETTOCAR.md`](NETTOCAR.md) | [NETTOCAR](https://github.com/omarbakkali/NETTOCAR) | `docs/previews/` (3 maquettes) | prêt |
+| [`daruma-construction.md`](daruma-construction.md) | [daruma-construction](https://github.com/omarbakkali/daruma-construction) | aucune | prêt |
+| [`jeux-catalogue.md`](jeux-catalogue.md) | [jeux-catalogue](https://github.com/omarbakkali/jeux-catalogue) | aucune | prêt |
+| [`github-profile.md`](github-profile.md) | [omarbakkali.](https://github.com/omarbakkali/omarbakkali.) | badges uniquement | prêt (voir note) |
 
-**Bonus — README de profil GitHub** : [`github-profile.md`](github-profile.md) est un README de profil complet
-(présentation, compétences, projets à la une, statistiques, contact). Il est prévu pour le dépôt
-[`omarbakkali.`](https://github.com/omarbakkali/omarbakkali.). Pour qu'il s'affiche en haut de votre profil GitHub, le
-dépôt doit s'appeler **exactement** `omarbakkali` (public) et contenir un fichier `README.md` à sa racine : renommez
-le dépôt dans *Settings → Repository name* avant d'y coller le contenu.
+> **README de profil** : pour que `github-profile.md` s'affiche en haut de votre profil GitHub, le dépôt doit
+> s'appeler **exactement** `omarbakkali` (public) et contenir un `README.md` à la racine. Renommez le dépôt dans
+> *Settings → Repository name* avant de publier (le script gère les deux noms).
 
 ---
 
-## Comment publier un README
+## Publier en une commande
 
-### Option 1 — depuis GitHub (le plus simple)
+```bash
+# 1) simulation : montre les fichiers qui seraient envoyés, sans rien pousser
+bash docs/repo-readmes/publish.sh --dry-run
 
-1. Ouvrir le dépôt concerné, cliquer sur `README.md`, puis sur l'icône crayon (**Edit**).
-2. Remplacer tout le contenu par celui du fichier correspondant de ce dossier.
+# 2) publication réelle
+bash docs/repo-readmes/publish.sh
+```
+
+Ce que fait le script, pour chaque dépôt : clone superficiel dans un dossier temporaire, remplacement du
+`README.md`, copie des captures aux bons endroits (`docs/screenshots/`, `docs/previews/`), puis **un seul commit**
+`docs: README professionnel…` et un push. Rien n'est stocké : il utilise vos identifiants git habituels.
+
+Le script affiche pour chaque dépôt ce qu'il a modifié ; il continue si un dépôt échoue et renvoie un code de sortie
+non nul à la fin.
+
+> ⚠️ **Droits d'écriture requis.** L'environnement de l'agent n'a accès en écriture qu'à ce dépôt de portfolio ; les
+> autres dépôts sont lus en lecture seule (`403 Permission denied`). Deux solutions : lancer `publish.sh` depuis
+> votre machine, ou reconnecter GitHub dans Arena en autorisant **tous les dépôts** — la publication peut alors être
+> faite directement depuis la session.
+
+---
+
+## Publier à la main
+
+### GitHub web (le plus simple)
+
+1. Ouvrir le dépôt, cliquer sur `README.md`, puis sur l'icône crayon (**Edit**).
+2. Coller le contenu du fichier correspondant de ce dossier.
 3. **Commit changes** avec un message du type `docs: README professionnel (aperçu, fonctionnalités, installation)`.
 
-### Option 2 — en local
+### Ligne de commande
 
 ```bash
 git clone https://github.com/omarbakkali/SyndicPro.git
-cp chemin/vers/docs/repo-readmes/SyndicPro.md SyndicPro/README.md
+cp docs/repo-readmes/SyndicPro.md SyndicPro/README.md
 cd SyndicPro && git add README.md && git commit -m "docs: README professionnel" && git push
 ```
 
-### Option 3 — avec `gh` (sans cloner)
+### `gh` (sans cloner)
 
 ```bash
 REPO=SyndicPro
@@ -50,27 +77,20 @@ gh api --method PUT "repos/omarbakkali/$REPO/contents/README.md" \
 
 ---
 
-## À propos des images
+## Les images
 
-Deux familles de liens cohabitent :
+- **Dépôts qui possèdent déjà leurs captures** (SyndicPro, TECHSOL) : chemins relatifs vers `docs/screenshots/`, rien
+  à faire.
+- **Dépôts enrichis par le script** (Dar-Anfa-Palace, zone-des-jeux, NETTOCAR) : les images sont copiées dans le
+  dépôt et référencées en relatif — chaque dépôt devient autonome.
+- **MOREA** : les liens pointent encore vers les images hébergées dans ce portfolio
+  (`raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/...`). Une fois le README publié, copiez
+  `portfolio_omar_pro_v22/assets/projects/morea/` dans `docs/screenshots/` du dépôt puis remplacez les URL par
+  `docs/screenshots/01-accueil.jpg`, etc.
 
-1. **Images déjà présentes dans le dépôt** (SyndicPro, TECHSOL) : chemins relatifs vers `docs/screenshots/`, rien à
-   faire — les fichiers existent et s'affichent immédiatement sur GitHub.
-2. **Images hébergées dans ce portfolio** (MOREA, Dar Anfa Palace, Zone de Jeux, NettoCar) : URL absolues vers
-   `raw.githubusercontent.com/omarbakkali/Omarbk-portfolio/main/...`. Elles s'affichent aussi immédiatement, sans
-   dupliquer un octet.
-
-Pour **rapatrier les images dans le dépôt concerné** (recommandé à terme, pour l'autonomie du dépôt) :
-
-```bash
-# dans le dépôt du projet
-mkdir -p docs/screenshots
-cp assets/projects/zonedejeux/1.jpg docs/screenshots/01-accueil.jpg
-# puis, dans README.md, remplacer les URL raw.githubusercontent.com par docs/screenshots/01-accueil.jpg
-```
-
-> ⚠️ Les URL `raw.githubusercontent.com` pointent vers la branche `main` : elles fonctionnent dès que ces fichiers
-> sont sur `main`. Si les captures sont déplacées ou renommées, pensez à mettre les liens à jour.
+Toutes les captures proviennent des applications réelles, avec des données de démonstration. Seul NettoCar utilise des
+**maquettes** (application desktop Windows non capturable dans cet environnement) : c'est indiqué explicitement dans
+son README.
 
 ---
 
@@ -78,7 +98,7 @@ cp assets/projects/zonedejeux/1.jpg docs/screenshots/01-accueil.jpg
 
 - [ ] Le lien de démonstration répond (SyndicPro, TECHSOL, Dar Anfa Palace, Zone de Jeux, MOREA).
 - [ ] Les identifiants de démonstration indiqués sont toujours valides (SyndicPro, TECHSOL).
-- [ ] Les captures affichées correspondent bien à la version actuelle du projet.
-- [ ] Le lien de licence pointe vers un fichier `LICENSE` réel (SyndicPro, TECHSOL et NettoCar en ont un).
-- [ ] Le dépôt MOREA est public, sinon remplacer l'URL par la bonne adresse.
+- [ ] Les captures correspondent à la version actuelle du projet.
+- [ ] Le lien de licence pointe vers un fichier `LICENSE` réel (SyndicPro, TECHSOL, NettoCar).
+- [ ] Le dépôt MOREA est bien public, sinon remplacer l'URL.
 - [ ] Les badges s'affichent (ils nécessitent un accès réseau à `img.shields.io`, normal sur GitHub).
