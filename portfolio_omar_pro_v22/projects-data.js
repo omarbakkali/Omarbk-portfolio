@@ -427,17 +427,159 @@ window.PROJECTS=[
   }
  },
  {
+ "slug": "opticloud",
+ "repo": "https://github.com/omarbakkali/OPTICLOUD",
+ "url": "https://omar.gt.tc/OPTICLOUD/auth/login.php",
+ "platform": "web",
+ "live": true,
+ "images": [
+   "assets/projects/opticloud/1.jpg",
+   "assets/projects/opticloud/2.jpg",
+   "assets/projects/opticloud/3.jpg",
+   "assets/projects/opticloud/4.jpg",
+   "assets/projects/opticloud/5.jpg",
+   "assets/projects/opticloud/6.jpg"
+  ],
+ "cover": 0,
+ "steps": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "text": {
+  "fr": {
+   "name": "OptiCloud",
+   "kind": "Application web de gestion pour magasin d’optique",
+   "title": "OptiCloud — Gestion d’un magasin d’optique",
+   "description": "Application web destinée à centraliser les opérations d’un magasin d’optique : gestion des clients, du catalogue de produits optiques, des commandes, des ventes et du stock.",
+   "how": [
+    {
+     "t": "Tableau de bord",
+     "d": "Une vue d’ensemble permet de retrouver les principaux modules de gestion et de consulter les indicateurs de l’activité."
+    },
+    {
+     "t": "Gestion des clients et partenaires",
+     "d": "L’application comprend des espaces pour gérer les clients, les opticiens et les fournisseurs."
+    },
+    {
+     "t": "Catalogue optique",
+     "d": "Les montures, les verres, les lentilles et les marques disposent de modules dédiés pour organiser le catalogue."
+    },
+    {
+     "t": "Commandes, ventes et stock",
+     "d": "Les modules de commandes, ventes, rendez-vous, stock et rapports accompagnent le suivi des opérations."
+    }
+   ],
+   "features": [
+    "Gestion des clients, opticiens et fournisseurs",
+    "Catalogue de montures, verres, lentilles et marques",
+    "Gestion des commandes et des ventes",
+    "Suivi du stock, des rendez-vous et des rapports"
+   ],
+   "tech": [
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Bootstrap",
+    "Chart.js"
+   ]
+  },
+  "en": {
+   "name": "OptiCloud",
+   "kind": "Optical store management web application",
+   "title": "OptiCloud — Optical store management",
+   "description": "Web application designed to centralize optical-store operations: customer records, optical product catalogue, orders, sales and inventory.",
+   "how": [
+    {
+     "t": "Dashboard",
+     "d": "An overview brings together the main management modules and activity indicators."
+    },
+    {
+     "t": "Customers and partners",
+     "d": "Dedicated areas manage customers, opticians and suppliers."
+    },
+    {
+     "t": "Optical catalogue",
+     "d": "Frames, lenses, contact lenses and brands each have dedicated catalogue modules."
+    },
+    {
+     "t": "Orders, sales and inventory",
+     "d": "Orders, sales, appointments, inventory and reports help track daily operations."
+    }
+   ],
+   "features": [
+    "Customer, optician and supplier management",
+    "Catalogue for frames, lenses, contact lenses and brands",
+    "Order and sales management",
+    "Inventory, appointment and report tracking"
+   ],
+   "tech": [
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Bootstrap",
+    "Chart.js"
+   ]
+  },
+  "ar": {
+   "name": "OptiCloud",
+   "kind": "تطبيق ويب لتدبير محل للنظارات",
+   "title": "OptiCloud — تدبير محل للنظارات",
+   "description": "تطبيق ويب يهدف إلى جمع عمليات محل النظارات في منصة واحدة: ملفات العملاء، كتالوج المنتجات البصرية، الطلبات، المبيعات والمخزون.",
+   "how": [
+    {
+     "t": "لوحة التحكم",
+     "d": "واجهة عامة تجمع أهم وحدات التدبير ومؤشرات النشاط."
+    },
+    {
+     "t": "العملاء والشركاء",
+     "d": "تتوفر أقسام مخصصة لتدبير العملاء وأخصائيي البصريات والموردين."
+    },
+    {
+     "t": "الكتالوج البصري",
+     "d": "توجد وحدات خاصة بالإطارات والعدسات والعدسات اللاصقة والعلامات التجارية."
+    },
+    {
+     "t": "الطلبات والمبيعات والمخزون",
+     "d": "تساعد وحدات الطلبات والمبيعات والمواعيد والمخزون والتقارير على تتبع العمليات اليومية."
+    }
+   ],
+   "features": [
+    "تدبير العملاء وأخصائيي البصريات والموردين",
+    "كتالوج الإطارات والعدسات والعدسات اللاصقة والعلامات التجارية",
+    "تدبير الطلبات والمبيعات",
+    "تتبع المخزون والمواعيد والتقارير"
+   ],
+   "tech": [
+    "PHP",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Bootstrap",
+    "Chart.js"
+   ]
+  }
+ }
+},
+ {
   "slug": "nettocar",
   "repo": "https://github.com/omarbakkali/NETTOCAR",
   "url": "",
   "platform": "desktop",
   "live": false,
   "images": [
-   "assets/project-previews/nettocar/1.jpg",
-   "assets/project-previews/nettocar/2.jpg",
-   "assets/project-previews/nettocar/3.jpg",
-   "assets/project-previews/nettocar/4.jpg",
-   "assets/project-previews/nettocar/5.jpg"
+   "assets/projects/opticloud/1.jpg",
+   "assets/projects/opticloud/2.jpg",
+   "assets/projects/opticloud/3.jpg",
+   "assets/projects/opticloud/4.jpg",
+   "assets/projects/opticloud/5.jpg",
+   "assets/projects/opticloud/6.jpg"
   ],
   "cover": 0,
   "steps": [
