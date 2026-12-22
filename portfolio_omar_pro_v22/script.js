@@ -18,7 +18,7 @@ function setLang(l){
  document.title=l==="fr"?FR_META.title:D[l].title;
  document.querySelector("meta[name=description]").content=l==="fr"?FR_META.desc:D[l].desc;
  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
- document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k=el.dataset.i18nPh;if(el.dataset.fr===undefined)el.dataset.fr=el.placeholder;el.placeholder=l==="fr"?el.dataset.fr:(D[l][k]||el.dataset.fr);});try{localStorage.setItem("lang",l);}catch(e){}
+ document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k=el.dataset.i18nPh;if(el.dataset.fr===undefined)el.dataset.fr=el.placeholder;el.placeholder=l==="fr"?el.dataset.fr:(D[l][k]||el.dataset.fr);});document.querySelectorAll('a[href*="CV_Omar_El_Bakkali"]').forEach(a=>a.setAttribute("href",l==="en"?"assets/CV_Omar_El_Bakkali_EN.pdf":"assets/CV_Omar_El_Bakkali.pdf"));try{localStorage.setItem("lang",l);}catch(e){}
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
 let saved="fr";try{saved=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")||"fr";}catch(e){}
