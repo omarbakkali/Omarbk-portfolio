@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:El Bakkali;Omar;;;
+FN:Omar El Bakkali
+TITLE:Développeur Full-Stack Junior
+TEL;TYPE=CELL:+212771739524
+EMAIL;TYPE=INTERNET:bakkaliomar26@gmail.com
+URL:https://github.com/omarbakkali
+URL:https://www.linkedin.com/in/omar-bakkali/
+ADR;TYPE=HOME:;;Tétouan;;;;Maroc
+NOTE:Développeur Full-Stack junior — portfolio de projets web et logiciels.
+END:VCARD

@@ -89,3 +89,42 @@ V24 : section "Parcours" supprimée (section, styles, traductions et lien du pie
 V25 : ajout du projet ZONE DE JEUX (boutique gaming, Vercel + GitHub) : carte 06/06 sur l'accueil, page project-zonedejeux.html,
 8 vraies captures dans assets/projects/zonedejeux/ + aperçu assets/project-previews/zonedejeux-preview.jpg.
 Compteurs 05 -> 06, textes FR / EN / AR mis à jour (intro, note des visuels, meta description).
+
+V28 — REFONTE TOTALE DU DESIGN (fichiers theme.css + fx2.js, chargés sur toutes les pages) :
+- Nouvelle identité : fond encre profonde, texte ivoire, accent corail (remplace le vert), titres en serif éditorial (Fraunces) avec mots clés en italique corail.
+- En-tête flottant en pilule, qui se cache en descendant et revient en remontant ; boutons arrondis ; cartes plus aérées avec survol corail.
+- Animations au défilement : texte qui s'allume mot par mot, lignes de section qui se tracent, portrait dévoilé, parallaxe douce, bandeau qui accélère avec le défilement, repère de sections à droite, grand nom en pied de page.
+- Carrousel des projets (molette) conservé, relooké ; pages projet reliées au même thème.
+- Image de partage regénérée aux nouvelles couleurs. Tout est désactivé si « réduire les animations ».
+
+V29 :
+- Couleurs d'origine rétablies (vert lime sur fond sombre) dans tout le site, image de partage comprise ; le nouveau design V28 (serif éditorial, en-tête flottant, animations) est conservé.
+- Section Projets : défilement épinglé à la molette, un projet à la fois. Le projet 1 entre par la DROITE, le projet 2 par la GAUCHE, le projet 3 par la droite, etc. (le précédent repart du côté d'où il est arrivé). Image et texte alternent de côté, l'image glisse en parallaxe, le texte apparaît ligne par ligne. Flèches / points / clavier conservés ; petits écrans : liste de cartes simple.
+
+V30 : section Projets sans épinglage, en défilement normal.
+- Cartes compactes (≈ 320 px de haut au lieu d'un grand écran) : image + titre + courte description + boutons (Voir les détails, GitHub, Voir le site).
+- Animation liée au défilement : la carte 1 glisse depuis la DROITE, la carte 2 depuis la GAUCHE, la 3 depuis la droite, etc., avec fondu et léger glissement de l'image. Fonctionne sur toutes les tailles d'écran (plus de dépendance à la hauteur de la fenêtre).
+- Filtres Tous / Web / Desktop conservés. Les points détaillés restent sur la page de chaque projet.
+
+V31 : nouveau design des cartes projet (étude de cas), même animation au défilement (droite / gauche) :
+- Capture dans une fenêtre de navigateur, posée dans un panneau sombre à halo vert ; grand numéro 01, 02… en filigrane (numérotation automatique, aussi avec les filtres) ; technologies affichées en pastilles ; bouton principal « Voir les détails » en vert, boutons GitHub / site en contour.
+
+V32 : menu déroulant « Projets » dans l'en-tête (sur toutes les pages).
+- Au survol de « Projets » (ou au focus clavier), un panneau s'ouvre avec les 7 projets : miniature, nom, type, flèche ; un clic ouvre la page du projet ; « Voir tous les projets » mène à la section Projets. Se ferme en quittant la zone, avec Échap ou au défilement.
+- Noms et types traduits automatiquement (FR / EN / AR) à partir de projects-data.js ; miniatures légères dans assets/thumbs/ (≈ 86 Ko au total).
+- Fonctions : fx2.js (bloc « Menu Projets »), theme.css (bloc V32). Masqué sur téléphone / petits écrans (le menu mobile garde le lien normal vers Projets).
+
+V33 : la section Projets (accueil) est revenue exactement à sa version d'origine (carrousel épinglé : un projet à la fois, la molette fait défiler latéralement, flèches / points / clavier, filtres Tous / Web / Desktop). Tout le reste de V32 est inchangé : thème, animations, en-tête flottant, menu déroulant « Projets », CV, pages projets, etc.
+Seul changement de style sur les projets : le titre des cartes a retrouvé sa police d'origine (sans-serif).
+
+V34 : contenu qui renforce le portfolio.
+- Pages projets SyndicPro, TECHSOL, MOREA et Dar Anfa : section « Étude de cas » (chiffres clés + Le défi / Ma solution / Ce que j'ai appris), en FR / EN / AR. Les chiffres viennent du code des projets (rôles, tables, pages, langues). À RELIRE : les textes « défi / solution / appris » ont été rédigés à partir du code, adaptez-les avec vos mots.
+- SyndicPro et TECHSOL : encadré « Tester en direct » avec comptes de démonstration (clic = copie). Comptes affichés : SyndicPro syndic (ahmed.syndic@syndic.ma) et copropriétaire (karim.b@mail.com) / password123 ; TECHSOL client (jean.dupont@example.com) / 111. Aucun compte administrateur affiché. VÉRIFIER que ces comptes fonctionnent sur les sites en ligne et les modifier dans projects-data.js (champ "demo") si besoin.
+- Section Contact : bouton « Prendre rendez-vous » (WhatsApp, message prérempli dans la langue du site) et « Ajouter à mes contacts » (assets/Omar_El_Bakkali.vcf).
+
+V35 : correction NETTOCAR — la page projet utilisait par erreur les images d'OptiCloud ; elle utilise de nouveau ses propres images (assets/project-previews/nettocar/1-5.jpg). Pour de vraies captures : les déposer dans assets/projects/nettocar/ (1.jpg, 2.jpg...), elles remplacent automatiquement les aperçus.
+
+V36 : titre et texte du hero remplacés par une présentation simple et directe (FR / EN / AR) : « Bonjour, je suis Omar. Je développe des sites web et des logiciels. » + paragraphe factuel (ISGI Tétouan, PHP / JavaScript / VB.NET) ; taille du titre ajustée (theme.css).
+
+V37 : nouveau CV (le meme fichier pour FR / EN / AR, ancien CV anglais retire) ; le projet s appelle desormais "SyndicPro" partout (site et CV).
+V38 : etablissement corrige : Supisi Informatique (FR / EN / AR).

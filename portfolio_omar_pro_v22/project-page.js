@@ -30,6 +30,9 @@
   document.title=t.name+" — Omar El Bakkali";
   document.querySelectorAll("[data-nav]").forEach(a=>a.textContent=u.nav[+a.dataset.nav]);
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===lang));
+  const C=P.case,D=P.demo;
+  const caseHtml=C?'<section class="pp-sec section-wrap pp-case"><div class="section-heading"><p class="eyebrow">'+u.caseT+'</p><span class="mono">'+esc(t.name)+'</span></div><div class="case-stats">'+C.stats.map(s=>'<div class="cs"><strong>'+s.v+'</strong><span>'+esc(s.l[lang])+'</span></div>').join('')+'</div><div class="case-grid">'+[["challenge","01"],["solution","02"],["learned","03"]].map(k=>'<article class="case-card"><span class="mono">'+k[1]+'</span><h3>'+u[k[0]]+'</h3><p>'+esc(C[k[0]][lang])+'</p></article>').join('')+'</div></section>':'';
+  const demoHtml=D?'<section class="pp-sec section-wrap pp-demo"><div class="demo-box"><div><h3>'+u.demoT+'</h3><p>'+u.demoP+'</p></div><div class="demo-rows">'+D.map(a=>'<div class="demo-row"><span class="mono">'+esc(a.role[lang])+'</span><button type="button" class="cp" data-v="'+esc(a.id)+'"><small>'+u.idl+'</small><b>'+esc(a.id)+'</b></button><button type="button" class="cp" data-v="'+esc(a.pw)+'"><small>'+u.pwl+'</small><b>'+esc(a.pw)+'</b></button></div>').join('')+'</div>'+(P.url?'<a class="button button-light" href="'+P.url+'" target="_blank" rel="noopener noreferrer"><span>'+u.opendemo+'</span> <span>↗</span></a>':'')+'</div></section>':'';
   const visit=P.url?'<a class="button button-light" href="'+P.url+'" target="_blank" rel="noopener noreferrer"><span>'+u.visit+'</span> <span>↗</span></a>':'';
   const code=P.repo?'<a class="gh-btn" href="'+P.repo+'" target="_blank" rel="noopener noreferrer">'+'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>'+'<span>'+u.code+'</span> <span aria-hidden="true">↗</span></a>':'';
   const status=P.live?u.online:u.nodemo,plat=P.platform==="web"?u.web:u.desktop;
@@ -49,7 +52,7 @@
    '<div class="frame pp-cover-small" id="cover">'+chrome()+'<img src="'+coverSrc()+'" alt="'+esc(t.name)+'">'+badge(u)+'</div></div>'+
    '<dl class="pp-meta"><div><dt class="mono">'+u.type+'</dt><dd>'+esc(t.kind)+'</dd></div><div><dt class="mono">'+u.platform+'</dt><dd>'+plat+'</dd></div><div><dt class="mono">'+u.status+'</dt><dd>'+status+'</dd></div><div><dt class="mono">'+u.stack+'</dt><dd>'+esc(t.tech.slice(0,4).join(" · "))+'</dd></div></dl>'+
   '</section>'+
-  '<section class="pp-sec section-wrap" id="how"><div class="section-heading"><p class="eyebrow">01 / '+u.how+'</p><span class="mono">'+esc(t.name)+'</span></div>'+
+  caseHtml+demoHtml+'<section class="pp-sec section-wrap" id="how"><div class="section-heading"><p class="eyebrow">01 / '+u.how+'</p><span class="mono">'+esc(t.name)+'</span></div>'+
    '<div class="story"><div class="story-stage" id="stage" role="button" tabindex="0"><div class="frame">'+chrome()+'<div class="layers">'+layers+'</div></div>'+badge(u)+'<span class="stage-count mono" id="stageCount">1 / '+n+'</span></div><ol class="story-steps">'+steps+'</ol></div></section>'+
   '<section class="pp-sec section-wrap"><div class="section-heading"><p class="eyebrow">02 / '+u.feat+'</p></div><div class="feat-grid">'+feats+'</div></section>'+
   '<section class="pp-sec section-wrap"><div class="section-heading"><p class="eyebrow">03 / '+u.tech+'</p></div><div class="tech-row">'+techs+'</div></section>'+
@@ -69,8 +72,9 @@
     steps.forEach(s=>s.classList.toggle("active",s===e.target));layers.forEach(l=>l.classList.toggle("on",+l.dataset.i===k));if(cnt)cnt.textContent=(k+1)+" / "+steps.length;}),{rootMargin:"-42% 0px -42% 0px"});
   steps.forEach(s=>io.observe(s));if(steps[0])steps[0].classList.add("active");
   rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");rv.unobserve(e.target);}}),{threshold:.12});
-  document.querySelectorAll(".pp-hero-text>*,.pp-hero .frame,.pp-meta,.pp-sec .section-heading,.feat,.tech-row span,.g-item,.pp-cta,.pp-next").forEach(el=>{el.classList.add("rv");rv.observe(el);});
+  document.querySelectorAll(".pp-hero-text>*,.pp-hero .frame,.pp-meta,.pp-sec .section-heading,.feat,.tech-row span,.g-item,.pp-cta,.pp-next,.cs,.case-card,.demo-box").forEach(el=>{el.classList.add("rv");rv.observe(el);});
   document.querySelectorAll(".g-item").forEach(b=>b.addEventListener("click",()=>openLb(+b.dataset.g)));
+  document.querySelectorAll(".cp").forEach(b=>b.addEventListener("click",()=>{if(navigator.clipboard)navigator.clipboard.writeText(b.dataset.v);const s=b.querySelector("small"),o=s.dataset.o||s.textContent;s.dataset.o=o;s.textContent=PROJECT_UI[lang].copied;clearTimeout(b._t);b._t=setTimeout(()=>{s.textContent=o;},1400);}));
   const stage=document.getElementById("stage");
   if(stage){const go=()=>{const cur=layers.findIndex(l=>l.classList.contains("on"));const src=layers[cur]?layers[cur].getAttribute("src"):null;const i=all().indexOf(src);openLb(i<0?0:i);};
    stage.addEventListener("click",go);stage.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});}
